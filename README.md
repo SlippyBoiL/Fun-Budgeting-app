@@ -81,6 +81,19 @@ BuildConfig.BACKEND_BASE_URL = "http://10.0.2.2:8000/"
 For a physical device, replace that build config value with the backend host on
 your local network, such as `http://192.168.1.50:8000/`.
 
+Build a debug APK from the command line:
+
+```bash
+cd android
+./gradlew :app:assembleDebug
+```
+
+The APK is written to:
+
+```text
+android/app/build/outputs/apk/debug/app-debug.apk
+```
+
 ## Gamification rules included
 
 - XP levels: 500 XP per level.

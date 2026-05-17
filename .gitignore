@@ -15,3 +15,7 @@ venv/
 .env
 
 *.log
+*.apk
+
+.tools/
+.android-sdk/
